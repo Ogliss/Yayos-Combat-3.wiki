@@ -1,42 +1,44 @@
-You can manually configure ammo by adding weaponTag to the def xml of the weapon in the following way. This is only possible for ranged weapons.
+# You can manually configure ammo by adding weaponTag to the def xml of the weapon in the following way.
 
-Case A - No ammunition system used
+_This is only possible for ranged weapons._
+
+## Case A - No ammunition system used
 
 `<weaponTags> <li>ammo_none</li> </weaponTags>`
 
-Case B - Custom ammo type
+## Case B - Custom ammo type
 
-Note : Refer to the 'Basic AmmoType Code List'
+_Note : Refer to the 'Basic AmmoType Code List'_
 
 {AmmoTypeCode}
 
 `<weaponTags> <li>ammo_primitive</li> </weaponTags>`
 
-Case C - Custom ammo type and Magazine amount
+## Case C - Custom ammo type and Magazine amount
 
 {AmmoTypeCode}/{Magazine amount}
 
 `<weaponTags> <li>ammo_primitive/999</li> </weaponTags>`
 
-Case D - Custom ammo type and Magazine amount and Ammo consume per shot
+## Case D - Custom ammo type and Magazine amount and Ammo consume per shot
 
 {AmmoTypeCode}/{Magazine amount}/{Ammo consume per shot}
 
 `<weaponTags> <li>ammo_primitive/999/5</li> </weaponTags>`
 
-Case E - Custom ammo def
+## Case E - Custom ammo def
 
 ammoDef_{YourDefName}/{Magazine amount}/{Ammo consume per shot}
 
 `<weaponTags> <li>ammoDef_Gold/999/5</li> </weaponTags>`
 
-Custom Def Ammo Notes
+## Custom Def Ammo Notes
 
 To make the custom ammo recipe disappear depending when the Yayo Combat ammo option Off Make sure to include 'yy_ammo' in the DefName of the RecipeDef that creates the ammo. 
 
 (Example: yy_ammo_recipe_myAmmo)
 
-Basic AmmoType Code List
+### Basic AmmoType Code List
 
 Note : _fire means Explosive ammo, _emp means Special ammo
 
