@@ -39,9 +39,7 @@ To make the custom ammo recipe disappear depending when the Yayo Combat ammo opt
 (Example: yy_ammo_recipe_myAmmo)
 
 ### Basic AmmoType Code List
-
 Note : _fire means Explosive ammo, _emp means Special ammo
-
 * ammo_primitive
 * ammo_primitive_fire
 * ammo_primitive_emp
